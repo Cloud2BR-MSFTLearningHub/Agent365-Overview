@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -50,10 +50,16 @@ traceable authorization.
 
 ## Runtime safeguards
 
+These are recommended safeguards; configure them in the supported runtime,
+tool, or governance system and verify enforcement for each integration.
+
 - Rate limits by tenant, app, and agent.
 - Timeouts and retry ceilings for external operations.
 - Human approval gates for high-impact actions.
 - Automatic suspension triggers for anomalous behaviors.
+
+For current Work IQ, Microsoft-hosted, and custom server options and their
+availability, see [MCP server options](https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview).
 
 ## Business example
 

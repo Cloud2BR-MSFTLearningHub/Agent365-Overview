@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -21,11 +21,11 @@ Last updated: 2026-08-04
 
 </details>
 
-Microsoft Agent 365 is the control plane for enterprise agent ecosystems. It helps
+Microsoft describes Agent 365 as the observability platform for AI. It helps
 organizations observe, govern, and secure agents across platforms, business units,
 and delivery models.
 
-![Three pillars of Microsoft Agent 365: observe, govern, and secure](https://learn.microsoft.com/en-us/microsoft-agent-365/media/overview/observe-govern-secure.png)
+![Four pillars of Microsoft Agent 365: management, governance, security, and business value](https://learn.microsoft.com/en-us/microsoft-agent-365/media/overview/agent-365-four-pillars.png)
 
 *Source: [Microsoft Agent 365 overview](https://learn.microsoft.com/en-us/microsoft-agent-365/overview).* 
 
@@ -42,8 +42,17 @@ Without an agent control plane, enterprises usually face four recurring problems
 - Unclear value: leadership sees spend growth but cannot consistently tie usage to
 	business outcomes.
 
-Agent 365 addresses these gaps by centralizing control while preserving delivery
-velocity for platform and product teams.
+Agent 365 can help address these gaps for supported agents and integrations;
+coverage and controls vary by platform, configuration, and licensing.
+
+## Availability and licensing
+
+Microsoft states that Agent 365 is generally available for commercial customers
+and licensed per user. At least one user must have a qualifying license to enable
+the service; feature and role requirements vary. Verify current
+[plans and prerequisites](https://learn.microsoft.com/en-us/microsoft-agent-365/overview)
+and the [service description](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365)
+before deployment.
 
 ## Conceptual architecture
 
@@ -82,13 +91,13 @@ auditable business process:
 
 | Domain | Target outcome | Evidence you should expect |
 | --- | --- | --- |
-| Discovery | Full agent inventory | Registry completeness, owner mapping, activity visibility |
+| Discovery | Improve agent inventory coverage | Registry completeness, owner mapping, activity visibility |
 | Governance | Consistent lifecycle control | Standard approvals, policy coverage, exception logs |
 | Security | Reduced attack and leakage risk | Access hardening, detection fidelity, response times |
 | Compliance | Audit-ready controls | Retention records, policy decisions, review evidence |
 | Value | Measurable business impact | Adoption, productivity, risk reduction KPIs |
 
-## Business example
+## Business example (illustrative)
 
 > A global organization has over 200 agents across Microsoft 365 Copilot,
 > Copilot Studio, and custom platforms. It implements Agent 365 to standardize

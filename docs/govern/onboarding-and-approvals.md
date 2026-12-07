@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -24,6 +24,9 @@ Onboarding should be fast for low-risk use cases and deliberate for high-risk
 agent capabilities. Approval depth must be proportional to risk.
 
 ## Approval lanes
+
+The lanes, targets, and approvers below are illustrative organizational choices,
+not default Agent 365 service-level agreements or automatic routing rules.
 
 | Lane | Criteria | Typical SLA (service-level agreement) |
 | --- | --- | --- |
@@ -59,6 +62,7 @@ agent capabilities. Approval depth must be proportional to risk.
 ## Business example
 
 > A customer support agent is approved in the standard lane. A follow-up request
-> adds finance data access, which automatically routes to elevated review. The
+> adds finance data access, which the organization's configured process routes
+> to elevated review. The
 > team receives fast initial delivery while preserving stronger control for the
 > higher-risk expansion.

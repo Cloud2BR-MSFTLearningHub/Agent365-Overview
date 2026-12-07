@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -23,6 +23,12 @@ Last updated: 2026-08-04
 
 Define which data classes and systems agents can access, transform, store, or
 transmit, and enforce policy guardrails before scaling adoption.
+
+Purview support depends on agent type, workload, configuration, and licensing.
+For Agent 365 agent instances, Microsoft documents automatic auditing and
+sensitive-data classification; other capabilities require applicable policies.
+Validate the [supported capabilities and limitations](https://learn.microsoft.com/en-us/purview/ai-agent-365)
+for each flow. Do not assume policies cover external runtimes or destinations.
 
 ![Microsoft 365 services that help prepare data for Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/media/copilot-services-help.png)
 
@@ -66,4 +72,5 @@ transmit, and enforce policy guardrails before scaling adoption.
 > sensitive zones but blocks highly regulated data. It enables DLP (data loss prevention) controls for
 > prompt and response channels and requires compliance-owner sign-off before any
 > zone expansion. The policy model allows productivity gains without violating data
-> residency and audit requirements.
+> residency and audit requirements after those requirements and control coverage
+> are independently validated.

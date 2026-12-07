@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -29,6 +29,11 @@ enterprise-scale data or control failures.
 *Source: [How Microsoft 365 Copilot works](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-architecture).* 
 
 ## Role model
+
+These are recommended organizational responsibilities, not a list of built-in
+roles. Microsoft documents which Entra roles can view and manage agents in the
+[roles and permissions matrix](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-roles-perms).
+Assign the least privileged role that supports the required action.
 
 | Role | Responsibility | Must not also own |
 | --- | --- | --- |
@@ -60,6 +65,9 @@ enterprise-scale data or control failures.
 - [ ] Break-glass usage is auditable and independently reviewed.
 
 ## Validation scenarios
+
+These are desired test outcomes, not guarantees of automatic Agent 365 behavior.
+Configure and test each control and alert for the relevant platform.
 
 | Scenario | Expected result |
 | --- | --- |

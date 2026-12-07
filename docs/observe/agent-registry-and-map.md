@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -20,14 +20,24 @@ Last updated: 2026-08-04
 
 ## Purpose
 
-The registry is your source of truth for agent inventory. Agent Map adds
-relationship context across identities, apps, tools, data, and activity.
+The registry provides an inventory of agents available to your organization.
+Agent Map groups agents by platform and can show agent relationships and details.
+Coverage varies by integration; reconcile the registry with source platforms.
+
+For supported [connected platforms](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connected-platforms),
+synchronization is currently manual and deletion reconciliation is not guaranteed.
+Connected platform integrations are generally read-only; a separate optional
+permission is required for an explicit source-agent deletion. Observability varies
+by platform and may require additional setup or preview participation.
 
 ![Observe capability icon from Microsoft Agent 365 documentation](https://learn.microsoft.com/en-us/microsoft-agent-365/media/hub/manage.png)
 
 *Source: [Microsoft Agent 365 documentation](https://learn.microsoft.com/en-us/microsoft-agent-365/).* 
 
 ## Minimum registry schema
+
+This is a recommended inventory checklist, not a claim that every field is
+available or editable in the built-in registry for every agent type.
 
 | Field | Why it is required |
 | --- | --- |
@@ -65,7 +75,7 @@ relationship context across identities, apps, tools, data, and activity.
 
 ## Business example
 
-> An enterprise discovers multiple duplicated support agents with inconsistent
-> ownership and permissions. Using Agent Map relationships, it consolidates them,
-> assigns clear ownership, and enforces a mandatory registration policy before
-> publication to production channels.
+> An enterprise reviews support-agent records with inconsistent ownership and
+> permissions. It verifies whether similar entries represent distinct lifecycle
+> records before consolidating agents, assigns clear ownership, and applies its
+> own registration process before publication.

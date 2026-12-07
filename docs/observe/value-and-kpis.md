@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -22,6 +22,12 @@ Last updated: 2026-08-04
 Agent programs fail when adoption and spend are measured without risk-adjusted
 outcome tracking. KPI design should connect usage to business impact and control
 health.
+
+Microsoft's [Agent 365 overview](https://learn.microsoft.com/en-us/microsoft-agent-365/overview)
+describes usage and Copilot Credits cost-management views, as well as
+[Business Analytics in preview](https://learn.microsoft.com/en-us/a365-business-analytics/).
+Availability, licensing, data coverage, and definitions vary; the KPIs below are
+recommended measures and may require additional data or analysis.
 
 ## KPI framework
 

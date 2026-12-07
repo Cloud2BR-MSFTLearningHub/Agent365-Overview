@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -28,6 +28,10 @@ observable, owned, policy-compliant, and reversible.
 *Source: [Microsoft Agent 365 documentation](https://learn.microsoft.com/en-us/microsoft-agent-365/).* 
 
 ## Lifecycle states
+
+These states describe a proposed operating process, not necessarily native
+product states. Available [lifecycle actions](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-actions)
+vary by agent type and do not automatically revoke connected-service credentials.
 
 | State | Entry criteria | Exit criteria |
 | --- | --- | --- |
@@ -65,4 +69,5 @@ observable, owned, policy-compliant, and reversible.
 
 > A procurement agent enters production with approved policies. Later, a new tool
 > integration raises its risk profile. The lifecycle framework automatically moves
-> the change through risk review and controlled reapproval before reactivation.
+> the change through risk review and controlled reapproval before reactivation,
+> using a separately configured organizational workflow.

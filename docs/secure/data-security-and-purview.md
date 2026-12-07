@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -22,6 +22,11 @@ Last updated: 2026-08-04
 
 Protect sensitive information in prompt, grounding, tool, and response flows with
 policy-driven controls that remain auditable at enterprise scale.
+
+Validate [Purview's supported Agent 365 capabilities](https://learn.microsoft.com/en-us/purview/ai-agent-365),
+licensing, workload coverage, and policy configuration before relying on a
+control. Labels or DLP policies do not automatically prevent every external
+transfer or cover all third-party agent interactions.
 
 ## Purview-aligned controls
 
@@ -51,5 +56,5 @@ policy-driven controls that remain auditable at enterprise scale.
 ## Business example
 
 > A healthcare operations agent drafts internal summaries from sensitive records.
-> Purview labels and DLP (data loss prevention) controls prevent external sharing, while retention and
-> audit policies preserve interaction evidence for compliance review.
+> The team tests applicable Purview labels and DLP controls against external
+> sharing scenarios, and validates retention and audit coverage before rollout.

@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -22,8 +22,9 @@ Last updated: 2026-08-04
 ## Design objective
 
 Design Agent365 as an enterprise control plane, not a single agent product. The
-control plane must provide consistent observability, governance, and security
-across all participating agent types.
+control plane should support observability, governance, and security for
+participating agent types. Verify support and gaps for each integration rather
+than assuming all platforms have identical controls.
 
 ![Microsoft Agent 365 documentation hub banner](https://learn.microsoft.com/en-us/microsoft-agent-365/media/hub/banner.png)
 

@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -46,11 +46,14 @@ single operating view, not separate dashboards with no correlation.
 
 ## Health scorecard example
 
+Thresholds are illustrative organizational targets, not Microsoft defaults.
+Telemetry availability and coverage depend on the agent and integration.
+
 | Metric | Green | Amber | Red |
 | --- | --- | --- | --- |
-| End-to-end success rate | >= 99% | 97% to 98.9% | < 97% |
-| P95 (95th percentile) latency | <= 3s | 3s to 6s | > 6s |
-| Policy violation rate | <= 0.1% | 0.1% to 0.5% | > 0.5% |
+| End-to-end success rate | >= 99% | >= 97% and < 99% | < 97% |
+| P95 (95th percentile) latency | <= 3s | > 3s and <= 6s | > 6s |
+| Policy violation rate | <= 0.1% | > 0.1% and <= 0.5% | > 0.5% |
 | Ownerless active agents | 0 | 1 to 2 | > 2 |
 
 ## Validation tests before production

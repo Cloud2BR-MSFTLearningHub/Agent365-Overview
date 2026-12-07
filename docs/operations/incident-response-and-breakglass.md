@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -39,6 +39,11 @@ Break-glass controls should be rare, explicit, and thoroughly audited.
 3. Preserve telemetry and policy evidence for investigation.
 4. Notify owner, security, and compliance stakeholders.
 5. Validate blast radius before partial or full service restoration.
+
+Blocking an agent does not necessarily revoke its connected-service permissions,
+credentials, or shared tools. Review the
+[documented lifecycle actions](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-actions)
+and contain each affected identity and integration separately.
 
 ## Break-glass governance
 

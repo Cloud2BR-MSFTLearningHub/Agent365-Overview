@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-06
 
 ----------
 
@@ -35,7 +35,16 @@ without forcing a single development framework.
 | Native Microsoft 365 Copilot extensibility | Copilot-first experiences with Microsoft-native channels |
 | Copilot Studio | Low-code agent development and managed publishing |
 | Agent365 SDK (software development kit) adapters | Existing custom or third-party agents requiring enterprise controls |
+| Connected platforms | Synchronize supported external agent inventories; capabilities vary by platform |
 | Hybrid multi-platform | Mixed estate with centralized governance requirements |
+
+The Agent 365 SDK adds identity, tooling, and notifications to an existing agent;
+it does not build, host, or run the agent. For new observability integrations use
+the separate [Microsoft OpenTelemetry Distro](https://learn.microsoft.com/en-us/microsoft-agent-365/developer/microsoft-opentelemetry):
+the former Agent 365 Observability SDK is deprecated. Agent user accounts and
+notifications require the Frontier preview. See the
+[SDK overview](https://learn.microsoft.com/en-us/microsoft-agent-365/developer/agent-365-sdk)
+for prerequisites and supported capabilities.
 
 ## Capability checklist for integration
 
