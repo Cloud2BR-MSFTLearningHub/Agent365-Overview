@@ -34,9 +34,11 @@ markdown_extensions:
       permalink: true
 extra_css:
   - assets/css/custom.css
+  - assets/css/translation.css
 extra_javascript:
   - assets/js/logo-link.js
   - assets/js/external-links.js
+  - assets/js/translation.js
 extra:
   generator: false
   social:
